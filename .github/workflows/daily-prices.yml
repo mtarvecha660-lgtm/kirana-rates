@@ -1,0 +1,42 @@
+name: Daily Market Price Update
+
+on:
+  schedule:
+    # 7:00 AM IST = 01:30 UTC daily
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install --quiet requests beautifulsoup4 lxml
+
+      - name: Fetch live market prices
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+        run: python3 scripts/fetch_market_prices.py
+
+      - name: Commit updated market_prices.json if changed
+        run: |
+          git config user.name "kirana-rates-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/market_prices.json
+          if git diff --staged --quiet; then
+            echo "No price changes to commit."
+          else
+            git commit -m "chore: daily market price update ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
