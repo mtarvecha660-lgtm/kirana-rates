@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kirana Rate Tracker — Riddhi Siddhi Store</title>
+  <meta name="description" content="Daily buying, selling, and live online market price tracker across JioMart, BigBasket, Blinkit, and IndiaMART." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">₹</div>
+        <div>
+          <h1 class="app-title">Kirana Rate Tracker</h1>
+          <p class="app-subtitle" id="storeSubtitle">Riddhi Siddhi Store · Mandsaur, MP</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="role-switch" role="tablist" aria-label="User Mode">
+          <button type="button" id="btnModeViewer" class="role-btn active" role="tab" aria-selected="true">
+            Viewer
+          </button>
+          <button type="button" id="btnModeEditor" class="role-btn" role="tab" aria-selected="false">
+            Editor
+          </button>
+        </div>
+        <button type="button" id="btnReloadLive" class="icon-btn" title="Reload latest live rates" aria-label="Reload latest live rates">
+          ↻
+        </button>
+      </div>
+    </div>
+
+    <div class="status-strip">
+      <div class="container status-strip-inner">
+        <span id="syncStatusPill" class="status-pill status-neutral">Loading live rates…</span>
+        <span id="lastFetchedLabel" class="muted-meta"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Dismissible Starter / Info Banner -->
+    <div id="starterBanner" class="info-banner hidden">
+      <div class="info-banner-text">
+        <strong>Starter catalog loaded:</strong> Buying &amp; Selling rates are editable sample values. Switch to <strong>Editor</strong> mode to update rates, add brands, or connect GitHub Sync for Person 2.
+      </div>
+      <button type="button" id="btnDismissStarter" class="banner-close" aria-label="Dismiss notice">✕</button>
+    </div>
+
+    <!-- Editor Action Bar (visible only in Editor mode) -->
+    <section id="editorBar" class="editor-bar hidden" aria-label="Editor controls">
+      <div class="editor-bar-primary">
+        <button type="button" id="btnAddProduct" class="btn btn-primary">+ Add Product</button>
+        <button type="button" id="btnAddSubproductGlobal" class="btn btn-secondary">+ Add Brand</button>
+        <button type="button" id="btnSaveSync" class="btn btn-accent">Save &amp; Sync Live</button>
+      </div>
+      <div class="editor-bar-secondary">
+        <button type="button" id="btnConnectSync" class="btn btn-ghost">Connect Sync</button>
+        <button type="button" id="btnRefreshMarket" class="btn btn-ghost">Refresh Market Prices</button>
+        <button type="button" id="btnOpenTools" class="btn btn-ghost">Import / Export</button>
+      </div>
+    </section>
+
+    <!-- Compact KPI Summary Strip -->
+    <section class="kpi-grid" aria-label="Summary metrics">
+      <div class="kpi-card">
+        <span class="kpi-label">Catalog</span>
+        <strong class="kpi-value" id="kpiCatalog">—</strong>
+        <span class="kpi-sub" id="kpiCatalogSub">products · brands</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Avg Margin</span>
+        <strong class="kpi-value num" id="kpiMargin">—</strong>
+        <span class="kpi-sub" id="kpiMarginSub">buying → selling</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Market Coverage</span>
+        <strong class="kpi-value num" id="kpiCoverage">—</strong>
+        <span class="kpi-sub" id="kpiCoverageSub">items with live rate</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">vs Market Avg</span>
+        <strong class="kpi-value num" id="kpiVsMarket">—</strong>
+        <span class="kpi-sub" id="kpiVsMarketSub">avg selling diff</span>
+      </div>
+    </section>
+
+    <!-- 5 Section Tabs: All / Average + 4 Individual Websites -->
+    <nav class="section-tabs-wrap" aria-label="Market price sections">
+      <div class="section-tabs" id="sectionTabs" role="tablist">
+        <button type="button" class="section-tab active" data-section="all" role="tab" aria-selected="true">
+          All / Average <span class="tab-count" id="countAll">0</span>
+        </button>
+        <button type="button" class="section-tab" data-section="jiomart" role="tab" aria-selected="false">
+          JioMart <span class="tab-count" id="countJiomart">0</span>
+        </button>
+        <button type="button" class="section-tab" data-section="bigbasket" role="tab" aria-selected="false">
+          BigBasket <span class="tab-count" id="countBigbasket">0</span>
+        </button>
+        <button type="button" class="section-tab" data-section="blinkit" role="tab" aria-selected="false">
+          Blinkit <span class="tab-count" id="countBlinkit">0</span>
+        </button>
+        <button type="button" class="section-tab" data-section="indiamart" role="tab" aria-selected="false">
+          IndiaMART <span class="tab-count" id="countIndiamart">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Site-specific Section Banner (shown when JioMart / BigBasket / Blinkit / IndiaMART tab active) -->
+    <section id="siteSectionBanner" class="site-banner hidden" aria-live="polite"></section>
+
+    <!-- Search, Filter, Sort Toolbar -->
+    <section class="toolbar" aria-label="Search and filter">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search product, company, or pack (e.g. Daawat, Salt)…" autocomplete="off" />
+      </div>
+      <div class="toolbar-selects">
+        <select id="productFilter" class="select-input" aria-label="Filter by product">
+          <option value="all">All Products</option>
+        </select>
+        <select id="sortSelect" class="select-input" aria-label="Sort items">
+          <option value="default">Sort: Catalog Order</option>
+          <option value="margin_desc">Highest Margin %</option>
+          <option value="market_diff_desc">Biggest Market Savings</option>
+          <option value="selling_asc">Selling Price: Low → High</option>
+          <option value="selling_desc">Selling Price: High → Low</option>
+          <option value="name_asc">Name: A → Z</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Main Product Groups List -->
+    <section id="catalogContainer" class="catalog-container" aria-live="polite">
+      <div class="empty-state">Loading products and market rates…</div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <span>Kirana Rate Tracker · Daily auto-fetch at 7:00 AM IST</span>
+      <span id="footerRepoLink"></span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Modal Backdrop -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" aria-hidden="true">
+    <!-- Add/Edit Main Product Modal -->
+    <div id="productModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <div class="modal-header">
+        <h2 id="productModalTitle">Add Main Product</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <form id="productForm" class="modal-body">
+        <input type="hidden" id="pmEditId" />
+        <div class="form-row">
+          <label for="pmName">Main Product Name *</label>
+          <input type="text" id="pmName" required placeholder="e.g. Biscuits, Cooking Oil, Tea" />
+        </div>
+        <div class="form-row">
+          <label for="pmCategory">Category</label>
+          <input type="text" id="pmCategory" placeholder="e.g. Staples & Spices, Snacks" />
+        </div>
+        <div id="pmFirstSubSection" class="form-divider-section">
+          <p class="form-section-title">First Company / Brand Sub-product (optional)</p>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="pmFirstBrand">Company / Brand</label>
+              <input type="text" id="pmFirstBrand" placeholder="e.g. Parle" />
+            </div>
+            <div class="form-row">
+              <label for="pmFirstPack">Pack Size</label>
+              <input type="text" id="pmFirstPack" placeholder="e.g. 1 kg or 800 g" />
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="pmFirstSubName">Sub-product Name</label>
+            <input type="text" id="pmFirstSubName" placeholder="e.g. Parle-G Gold Biscuits" />
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="pmFirstBuying">Buying Price (₹)</label>
+              <input type="number" id="pmFirstBuying" step="0.01" min="0" placeholder="0" />
+            </div>
+            <div class="form-row">
+              <label for="pmFirstSelling">Selling Price (₹)</label>
+              <input type="number" id="pmFirstSelling" step="0.01" min="0" placeholder="0" />
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Product</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Add/Edit Company Sub-product Modal -->
+    <div id="subproductModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+      <div class="modal-header">
+        <h2 id="subModalTitle">Add Company Sub-product</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <form id="subproductForm" class="modal-body">
+        <input type="hidden" id="smEditSubId" />
+        <input type="hidden" id="smOrigProdId" />
+        <div class="form-row">
+          <label for="smProductSelect">Main Product *</label>
+          <select id="smProductSelect" required></select>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="smBrand">Company / Brand *</label>
+            <input type="text" id="smBrand" required placeholder="e.g. Tata, Daawat, Fortune" />
+          </div>
+          <div class="form-row">
+            <label for="smPack">Pack Size / Unit *</label>
+            <input type="text" id="smPack" required placeholder="e.g. 1 kg, 5 kg, 1 L" />
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="smName">Sub-product Display Name *</label>
+          <input type="text" id="smName" required placeholder="e.g. Tata Iodised Salt" />
+        </div>
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="smBuying">Buying Price (₹) *</label>
+            <input type="number" id="smBuying" required step="0.01" min="0" placeholder="24" />
+          </div>
+          <div class="form-row">
+            <label for="smSelling">Selling Price (₹) *</label>
+            <input type="number" id="smSelling" required step="0.01" min="0" placeholder="28" />
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="smQuery">Daily Search Query (optional)</label>
+          <input type="text" id="smQuery" placeholder="Auto-generated from Brand + Name + Pack if blank" />
+        </div>
+
+        <details class="form-details">
+          <summary>Direct Site URLs &amp; Manual Market Price Overrides</summary>
+          <p class="form-hint">Paste direct product URLs for daily fetching, or enter a manual ₹ override for any site currently blocked.</p>
+          <div class="site-override-grid">
+            <div class="form-row">
+              <label for="smUrlJiomart">JioMart URL</label>
+              <input type="url" id="smUrlJiomart" placeholder="https://www.jiomart.com/..." />
+            </div>
+            <div class="form-row">
+              <label for="smManJiomart">JioMart Manual ₹</label>
+              <input type="number" id="smManJiomart" step="0.01" min="0" placeholder="Auto" />
+            </div>
+
+            <div class="form-row">
+              <label for="smUrlBigbasket">BigBasket URL</label>
+              <input type="url" id="smUrlBigbasket" placeholder="https://www.bigbasket.com/pd/..." />
+            </div>
+            <div class="form-row">
+              <label for="smManBigbasket">BigBasket Manual ₹</label>
+              <input type="number" id="smManBigbasket" step="0.01" min="0" placeholder="Auto" />
+            </div>
+
+            <div class="form-row">
+              <label for="smUrlBlinkit">Blinkit URL</label>
+              <input type="url" id="smUrlBlinkit" placeholder="https://blinkit.com/prn/..." />
+            </div>
+            <div class="form-row">
+              <label for="smManBlinkit">Blinkit Manual ₹</label>
+              <input type="number" id="smManBlinkit" step="0.01" min="0" placeholder="Auto" />
+            </div>
+
+            <div class="form-row">
+              <label for="smUrlIndiamart">IndiaMART URL</label>
+              <input type="url" id="smUrlIndiamart" placeholder="Optional — searched automatically" />
+            </div>
+            <div class="form-row">
+              <label for="smManIndiamart">IndiaMART Manual ₹</label>
+              <input type="number" id="smManIndiamart" step="0.01" min="0" placeholder="Auto" />
+            </div>
+          </div>
+        </details>
+
+        <div class="modal-footer modal-footer-between">
+          <button type="button" id="btnDeleteSubInModal" class="btn btn-danger-ghost hidden">Delete Brand</button>
+          <div class="modal-footer-right">
+            <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Connect Sync (GitHub PAT) Modal -->
+    <div id="syncModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
+      <div class="modal-header">
+        <h2 id="syncModalTitle">Connect Live Sync (Person 1)</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-intro">
+          Connect once on Person 1’s phone or computer so every rate update syncs straight to Person 2’s Viewer link (₹0 cost). Your token stays only in this browser and is never committed.
+        </p>
+        <ol class="sync-steps">
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub Fine-Grained Tokens ↗</a>.</li>
+          <li>Under <strong>Repository access</strong>, pick <strong>Only select repositories</strong> → <code>kirana-rates</code>.</li>
+          <li>Under <strong>Permissions → Repository permissions</strong>, set <strong>Contents: Read and write</strong> and <strong>Actions: Read and write</strong>.</li>
+          <li>Generate the token and paste it below. Person 2 never needs a token.</li>
+        </ol>
+        <div class="form-row">
+          <label for="ghTokenInput">GitHub Fine-Grained Token</label>
+          <input type="password" id="ghTokenInput" placeholder="github_pat_..." autocomplete="off" />
+        </div>
+        <div id="syncModalStatus" class="sync-modal-status"></div>
+        <div class="modal-footer modal-footer-between">
+          <button type="button" id="btnDisconnectSync" class="btn btn-danger-ghost hidden">Disconnect</button>
+          <div class="modal-footer-right">
+            <button type="button" class="btn btn-ghost" data-close-modal>Close</button>
+            <button type="button" id="btnSaveToken" class="btn btn-primary">Verify &amp; Connect</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Import / Export Backup Tools Modal -->
+    <div id="toolsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="toolsModalTitle">
+      <div class="modal-header">
+        <h2 id="toolsModalTitle">Backup, Import &amp; Export</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="tools-grid">
+          <button type="button" id="btnExportCsv" class="tool-tile">
+            <strong>Export CSV Sheet</strong>
+            <span>Download all products, buying, selling, margin &amp; 4-site market prices for Excel / Sheets.</span>
+          </button>
+          <button type="button" id="btnExportJson" class="tool-tile">
+            <strong>Export JSON Backup</strong>
+            <span>Save a full backup of your catalog (products.json).</span>
+          </button>
+          <label class="tool-tile tool-tile-file">
+            <strong>Import JSON Catalog</strong>
+            <span>Load a previously exported products.json file into Editor mode.</span>
+            <input type="file" id="importJsonInput" accept=".json,application/json" hidden />
+          </label>
+          <button type="button" id="btnResetLocal" class="tool-tile tool-tile-warn">
+            <strong>Discard Local Draft</strong>
+            <span>Reset local browser edits back to the latest live GitHub catalog.</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
