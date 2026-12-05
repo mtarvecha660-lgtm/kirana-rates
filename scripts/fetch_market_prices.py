@@ -560,11 +560,32 @@ def fetch_serper_fallback(site: str, sub: dict, session: requests.Session, api_k
         combined = f"{title} {snippet}"
         if not brand_matches(combined, sub.get("brand", "")):
             continue
-        if not pack_matches(title, target_qty, target_fam):
+        if not (pack_matches(title, target_qty, target_fam) or pack_matches(snippet, target_qty, target_fam)):
             continue
-        for raw_txt in [str(item.get("price") or ""), combined]:
-            for m in re.finditer(r"(?:₹|Rs\.?|INR)\s*([\d,]+(?:\.\d+)?)", raw_txt, re.I):
-                val = float(m.group(1).replace(",", ""))
+        # 1) Structured price field from search result (often bare numeric or with ₹)
+        p_raw = item.get("price")
+        if p_raw is not None:
+            for m in re.finditer(r"(\d[\d,]*(?:\.\d+)?)", str(p_raw)):
+                try:
+                    val = float(m.group(1).replace(",", ""))
+                except ValueError:
+                    continue
+                if price_sane(val, ref_price):
+                    return {
+                        "price": round(val, 2),
+                        "source_url": link,
+                        "matched_title": title[:140],
+                        "method": "search_index",
+                        "fetched_at": now_iso(),
+                        "status": "ok",
+                    }
+        # 2) Currency-prefixed price in title/snippet/priceRange
+        for raw_txt in [str(item.get("priceRange") or ""), combined]:
+            for m in re.finditer(r"(?:₹|Rs\.?|INR)\s*(\d[\d,]*(?:\.\d+)?)", raw_txt, re.I):
+                try:
+                    val = float(m.group(1).replace(",", ""))
+                except ValueError:
+                    continue
                 if price_sane(val, ref_price):
                     return {
                         "price": round(val, 2),
