@@ -75,8 +75,14 @@ html, body {
 .brand-block {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   min-width: 0;
+  flex: 1 1 auto;
+}
+
+.brand-block > div:last-child {
+  min-width: 0;
+  overflow: hidden;
 }
 
 .brand-mark {
@@ -97,11 +103,14 @@ html, body {
 .app-title {
   margin: 0;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--ink);
   line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .app-subtitle {
@@ -133,8 +142,8 @@ html, body {
   background: transparent;
   color: var(--ink-2);
   font-weight: 600;
-  font-size: 13px;
-  padding: 6px 12px;
+  font-size: 12.5px;
+  padding: 5px 10px;
   border-radius: 999px;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease;
@@ -1141,6 +1150,13 @@ html, body {
 
 /* Desktop Responsive Enhancements */
 @media (min-width: 720px) {
+  .app-title {
+    font-size: 18px;
+  }
+  .role-btn {
+    font-size: 13px;
+    padding: 6px 13px;
+  }
   .kpi-grid {
     grid-template-columns: repeat(4, 1fr);
     gap: 12px;
