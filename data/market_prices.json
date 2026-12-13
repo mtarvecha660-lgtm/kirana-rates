@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-12T16:00:50Z",
+  "updated_at": "2026-12-13T14:56:43Z",
   "total_subproducts": 16,
   "serper_fallback_used": true,
   "site_stats": {
     "jiomart": {
-      "ok": 0,
+      "ok": 1,
       "blocked": 0,
-      "not_found": 16
+      "not_found": 15
     },
     "bigbasket": {
-      "ok": 16,
+      "ok": 15,
       "blocked": 0,
-      "not_found": 0
+      "not_found": 1
     },
     "blinkit": {
-      "ok": 16,
+      "ok": 15,
       "blocked": 0,
-      "not_found": 0
+      "not_found": 1
     },
     "indiamart": {
       "ok": 16,
@@ -31,40 +31,40 @@
       "name": "Tata Iodised Salt",
       "brand": "Tata",
       "pack": "1 kg",
-      "average_price": 39.0,
+      "average_price": 35.33,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/product/tata-iodised-salt-1-kg-milcl7-31049048",
-          "matched_title": "Buy Tata Iodised Salt 1 kg Online at Best Prices in India - JioMart",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:06Z",
+          "fetched_at": "2026-12-13T14:55:27Z",
           "status": "not_found",
-          "note": "JioMart shows 'Currently unavailable' without local Indian pincode"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 28.0,
-          "source_url": "https://www.bigbasket.com/pd/241600/tata-salt-iodized-1-kg-pouch/",
-          "matched_title": "Buy Tata Salt Iodized 1 Kg Pouch Online At Best Price of Rs 28",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:13Z",
+          "price": 22.0,
+          "source_url": "https://www.bigbasket.com/pd/40017970/tata-salt-iodised-crystal-salt-1-kg/",
+          "matched_title": "Tata Salt Iodised Crystal Salt/Uppu 1 kg",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:55:38Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 60.0,
+          "price": 55.0,
           "source_url": "https://blinkit.com/prn/tata-salt-vacuum-evaporated-iodised/prid/105",
           "matched_title": "Buy Tata Salt (Vacuum Evaporated Iodised) Online",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:25Z",
+          "fetched_at": "2026-12-13T14:55:41Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 29.0,
-          "source_url": "https://export.indiamart.com/products/?id=26464805233&pos=2&kwd=tata salt&tags=BB||||9839.57|Price|product||-|-res:RC3|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:4|qr_nm:splt-rlx-gd|cs:14565|com-cf:nl|ptrs:na|mc:189177|cat:15|qry_typ:P|lang:en|rtn:0-0-0-0-6-3-1|qrd:261212|mrd:260924|prdt:261212&src_ref=c3JjX3JlZj0zOTIyNTc1&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=26464805233&pos=2&kwd=tata salt&tags=BB||||9839.57|Price|product||-|-res:RC3|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:4|qr_nm:splt-rlx-gd|cs:14567|com-cf:nl|ptrs:na|mc:189177|cat:15|qry_typ:P|lang:en|rtn:0-0-0-0-6-3-1|qrd:261213|mrd:260924|prdt:261213&src_ref=c3JjX3JlZj0zOTIyNTc1&view=grid",
           "matched_title": "Tata Salt 1kg (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:20Z",
+          "fetched_at": "2026-12-13T14:55:34Z",
           "status": "ok"
         }
       }
@@ -75,24 +75,23 @@
       "name": "Aashirvaad Shudh Iodised Salt",
       "brand": "Aashirvaad",
       "pack": "1 kg",
-      "average_price": 29.84,
-      "sites_ok": 3,
+      "average_price": 40.12,
+      "sites_ok": 4,
       "sites": {
         "jiomart": {
-          "price": null,
-          "source_url": "https://www.jiomart.com/p/groceries/aashirvaad-pure-iodised-salt-1-kg/490000070",
-          "matched_title": "JioMart: India's online shopping",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:04Z",
-          "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "price": 68.5,
+          "source_url": "https://www.google.com/goto",
+          "matched_title": "Buy Uttam Shahi Masale Lal Mirch Powder 1KG PACK OF ...",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:55:46Z",
+          "status": "ok"
         },
         "bigbasket": {
-          "price": 27.52,
-          "source_url": "https://www.bigbasket.com/pd/236834/aashirvaad-salt-iodised-1-kg-pouch/",
-          "matched_title": "Buy Aashirvaad Salt Iodised 1 Kg Pouch Online At Best Price of Rs 27.52",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:09Z",
+          "price": 30.0,
+          "source_url": "https://www.google.com/goto",
+          "matched_title": "Aashirvaad Salt/Uppu - Iodised, 1 kg Pouch",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:55:48Z",
           "status": "ok"
         },
         "blinkit": {
@@ -100,15 +99,15 @@
           "source_url": "https://www.google.com/goto",
           "matched_title": "Aashirvaad Iodized Crystal Salt for Traditional Dishes Price",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:20Z",
+          "fetched_at": "2026-12-13T14:55:51Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 30.0,
-          "source_url": "https://dir.indiamart.com/bengaluru/aashirvaad-salt.html",
+          "source_url": "https://www.google.com/goto",
           "matched_title": "Aashirvaad Salt Price in Bengaluru",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:22Z",
+          "fetched_at": "2026-12-13T14:55:53Z",
           "status": "ok"
         }
       }
@@ -119,24 +118,24 @@
       "name": "Catch Pink Rock Salt (Sendha)",
       "brand": "Catch",
       "pack": "1 kg",
-      "average_price": 82.13,
+      "average_price": 103.67,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/catch-premium-pink-rock-salt-1-kg/593641641",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:08Z",
+          "fetched_at": "2026-12-13T14:55:29Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 80.4,
+          "price": 120.0,
           "source_url": "https://www.bigbasket.com/pd/40240565/catch-pink-rock-salt-premium-rich-in-minerals-helps-in-digestion-improves-skin-health-1-kg-pouch/",
-          "matched_title": "Buy Catch Premium Iodized Pink Rock Salt/Sendha Namak Online at Best Price of Rs 80.4",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:15Z",
+          "matched_title": "Catch Premium Iodized Pink Rock Salt/Sendha Namak",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:55:43Z",
           "status": "ok"
         },
         "blinkit": {
@@ -144,15 +143,15 @@
           "source_url": "https://blinkit.com/prn/catch-premium-iodized-pink-rock-salt-/-sendha-namak/prid/480365",
           "matched_title": "Catch Premium Iodized Pink Rock Salt / Sendha Namak ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:29Z",
+          "fetched_at": "2026-12-13T14:55:45Z",
           "status": "ok"
         },
         "indiamart": {
-          "price": 85.0,
-          "source_url": "https://dir.indiamart.com/new-delhi/himalayan-pink-salt.html",
-          "matched_title": "Himalayan Pink Salt Wholesalers & Distributors in New Delhi",
+          "price": 110.0,
+          "source_url": "https://www.google.com/goto",
+          "matched_title": "Catch Common Salt - Latest Price, Dealers & Retailers in ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:31Z",
+          "fetched_at": "2026-12-13T14:55:47Z",
           "status": "ok"
         }
       }
@@ -163,7 +162,7 @@
       "name": "Daawat Rozana Gold Basmati Rice",
       "brand": "Daawat",
       "pack": "1 kg",
-      "average_price": 102.67,
+      "average_price": 98.0,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
@@ -171,32 +170,32 @@
           "source_url": "",
           "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:58:55Z",
+          "fetched_at": "2026-12-13T14:55:25Z",
           "status": "not_found",
           "note": "No JioMart URL configured"
         },
         "bigbasket": {
           "price": 114.0,
-          "source_url": "https://www.bigbasket.com/pd/255849/daawat-basmati-rice-rozana-gold-1-kg-pouch/",
-          "matched_title": "Buy Daawat Basmati Rice Rozana Gold 1 Kg Pouch Online At Best Price of Rs 114",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:02Z",
+          "source_url": "https://www.google.com/goto",
+          "matched_title": "Daawat Rozana Gold Basmati Rice 3x1 kg (Multipack)",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:55:34Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 114.0,
-          "source_url": "https://www.google.com/goto",
-          "matched_title": "Daawat Rozana Gold Basmati Rice (Medium Grain) Price",
+          "price": 100.0,
+          "source_url": "https://blinkit.com/prn/daawat-rozana-super-basmati-rice-medium-grain/prid/60660",
+          "matched_title": "Buy Daawat Rozana-Super Basmati Rice (Medium Grain) ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:08Z",
+          "fetched_at": "2026-12-13T14:55:35Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 80.0,
-          "source_url": "https://export.indiamart.com/products/?id=2858871716012&pos=7&kwd=daawat rozana gold basmati rice&tags=BA||||8752.144|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:7|qr_nm:gd|cs:16072|com-cf:nl|ptrs:na|mc:185156|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-3-7-0|qrd:261212|mrd:260915|prdt:261212&src_ref=c3JjX3JlZj0xMjkyNTAzMDI=&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=2858871716012&pos=7&kwd=daawat rozana gold basmati rice&tags=BA||||8752.144|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:7|qr_nm:gd|cs:16074|com-cf:nl|ptrs:na|mc:185156|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-3-7-0|qrd:261213|mrd:260915|prdt:261213&src_ref=c3JjX3JlZj0xMjkyNTAzMDI=&view=grid",
           "matched_title": "Daawat Rozana Gold Basmati Rice (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:05Z",
+          "fetched_at": "2026-12-13T14:55:30Z",
           "status": "ok"
         }
       }
@@ -207,40 +206,40 @@
       "name": "India Gate Classic Basmati Rice",
       "brand": "India Gate",
       "pack": "1 kg",
-      "average_price": 157.67,
+      "average_price": 162.67,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/india-gate-classic-basmati-rice-1-kg/490008230",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:18Z",
+          "fetched_at": "2026-12-13T14:55:42Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
           "price": 262.0,
           "source_url": "https://www.bigbasket.com/pd/243336/india-gate-basmati-rice-classic-1-kg-pouch/",
-          "matched_title": "Buy India Gate Basmati Rice Classic 1 Kg Pouch Online At Best Price of Rs 262",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:22Z",
+          "matched_title": "India Gate Basmati Rice/Basmati Akki - Classic 1 kg",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:55:54Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 139.0,
-          "source_url": "https://blinkit.com/prn/india-gate-classic-basmati-rice-(extra-long-grain)/prid/475554",
+          "price": 154.0,
+          "source_url": "https://blinkit.com/prn/india-gate-classic-basmati-rice/prid/475554",
           "matched_title": "India Gate Classic Gold Standard Basmati Rice (Extra ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:33Z",
+          "fetched_at": "2026-12-13T14:55:56Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 72.0,
-          "source_url": "https://export.indiamart.com/products/?id=2857619480273&pos=1&kwd=india gate classic basmati rice&tags=BA||||9528.781|Price|product||-|-res:RC2|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:7|qr_nm:gd|cs:15805|com-cf:nl|ptrs:na|mc:187886|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261212|mrd:260915|prdt:261212&src_ref=c3JjX3JlZj0yODY2OTU4Nw==&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=2857619480273&pos=1&kwd=india gate classic basmati rice&tags=BA||||9528.781|Price|product||-|-res:RC2|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:7|qr_nm:gd|cs:15807|com-cf:nl|ptrs:na|mc:187886|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261213|mrd:260915|prdt:261213&src_ref=c3JjX3JlZj0yODY2OTU4Nw==&view=grid",
           "matched_title": "India Gate Daily Premium Basmati Rice (1 Kg HDPE Bag) (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:29Z",
+          "fetched_at": "2026-12-13T14:55:50Z",
           "status": "ok"
         }
       }
@@ -251,40 +250,40 @@
       "name": "Fortune Everyday Rozana Basmati Rice",
       "brand": "Fortune",
       "pack": "1 kg",
-      "average_price": 102.33,
+      "average_price": 103.33,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/fortune-everyday-rozana-basmati-rice-1-kg/590142256",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:31Z",
+          "fetched_at": "2026-12-13T14:55:43Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 95.0,
-          "source_url": "https://www.google.com/goto",
-          "matched_title": "Fortune Rozana Super Basmati Rice, 1 kg",
+          "price": 120.0,
+          "source_url": "https://www.bigbasket.com/pd/40022616/fortune-rozana-basmati-rice-suitable-for-daily-cooking-1-kg-pouch/",
+          "matched_title": "Fortune Basmati Rice/Basmati Akki - Rozana 1 kg",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:41Z",
+          "fetched_at": "2026-12-13T14:55:52Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 122.0,
-          "source_url": "https://www.google.com/goto",
+          "price": 100.0,
+          "source_url": "https://blinkit.com/prn/fortune-rozana-super-basmati-rice-medium-grain/prid/607706",
           "matched_title": "Fortune Rozana Super Basmati Rice (Medium Grain) Price",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:42Z",
+          "fetched_at": "2026-12-13T14:55:54Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 90.0,
-          "source_url": "https://export.indiamart.com/products/?id=2859276745973&pos=4&kwd=fortune rozana basmati rice&tags=CB||||8954.051|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15802|com-cf:nl|ptrs:na|mc:187740|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-0-10-0|qrd:261212|mrd:260915|prdt:261212&src_ref=c3JjX3JlZj0yMTIyNTk4NTU=&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=2859276745973&pos=4&kwd=fortune rozana basmati rice&tags=CB||||8954.051|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15804|com-cf:nl|ptrs:na|mc:187740|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-0-10-0|qrd:261213|mrd:260915|prdt:261213&src_ref=c3JjX3JlZj0yMTIyNTk4NTU=&view=grid",
           "matched_title": "Fortune Rozana Basmati Rice (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:38Z",
+          "fetched_at": "2026-12-13T14:55:47Z",
           "status": "ok"
         }
       }
@@ -295,24 +294,24 @@
       "name": "Madhur Pure & Hygienic Sugar",
       "brand": "Madhur",
       "pack": "1 kg",
-      "average_price": 58.99,
+      "average_price": 61.33,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/madhur-pure-hygienic-sugar-1-kg/490861955",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:35Z",
+          "fetched_at": "2026-12-13T14:55:49Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 52.96,
+          "price": 60.0,
           "source_url": "https://www.bigbasket.com/pd/244096/madhur-sugar-refined-1-kg-pouch/",
-          "matched_title": "Buy Madhur Sugar Refined 1 Kg Pouch Online At Best Price of Rs 52.96",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:41Z",
+          "matched_title": "Madhur Sugar/Sakkare - Refined 1 kg Pouch",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:00Z",
           "status": "ok"
         },
         "blinkit": {
@@ -320,15 +319,15 @@
           "source_url": "https://blinkit.com/prn/madhur-pure-hygienic-s30-sulphurless-sugar/prid/456193",
           "matched_title": "Madhur Pure & Hygienic S30 Sulphurless Sugar Price",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:50Z",
+          "fetched_at": "2026-12-13T14:56:02Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 48.0,
-          "source_url": "https://export.indiamart.com/products/?id=24308340873&pos=2&kwd=madhur sugar&tags=CB||||9839.57|Price|product||-|-res:RC3|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:4|qr_nm:splt-rlx-gd|cs:14917|com-cf:nl|ptrs:na|mc:221193|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-3-7-0|qrd:261212|mrd:260924|prdt:261212&src_ref=c3JjX3JlZj0xNDQyNjM4&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=24308340873&pos=2&kwd=madhur sugar&tags=CB||||9839.57|Price|product||-|-res:RC3|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:4|qr_nm:splt-rlx-gd|cs:14919|com-cf:nl|ptrs:na|mc:221193|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-3-7-0|qrd:261213|mrd:260924|prdt:261213&src_ref=c3JjX3JlZj0xNDQyNjM4&view=grid",
           "matched_title": "Madhur Pure Hygenic Sulphur Free Sugar 1kg (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:47Z",
+          "fetched_at": "2026-12-13T14:55:56Z",
           "status": "ok"
         }
       }
@@ -339,40 +338,41 @@
       "name": "Trust Classic Sulphurless Sugar",
       "brand": "Trust",
       "pack": "1 kg",
-      "average_price": 68.8,
-      "sites_ok": 3,
+      "average_price": 56.5,
+      "sites_ok": 2,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/trust-classic-sulphurless-sugar-1-kg/490768919",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:40Z",
+          "fetched_at": "2026-12-13T14:55:55Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 72.39,
-          "source_url": "https://www.bigbasket.com/pd/70001392/trust-classic-sulphurless-sugar-1-kg/",
-          "matched_title": "Buy Trust Classic Sulphurless Sugar Online at Best Price of Rs 72.39",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:45Z",
+          "price": 50.0,
+          "source_url": "https://www.google.com/goto",
+          "matched_title": "Trust Classic Superfine Sugar/Sakkare 500 g",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:04Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 71.0,
-          "source_url": "https://blinkit.com/prn/trust-coffee-demerara-sugar/prid/61752",
-          "matched_title": "Trust Coffee Demerara Sugar Price - Buy Online at Best ...",
-          "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:54Z",
-          "status": "ok"
+          "price": null,
+          "source_url": "",
+          "matched_title": "",
+          "method": "direct",
+          "fetched_at": "2026-12-13T14:55:58Z",
+          "status": "not_found",
+          "note": "No Blinkit URL configured"
         },
         "indiamart": {
           "price": 63.0,
-          "source_url": "https://export.indiamart.com/products/?id=23041684788&pos=4&kwd=trust classic sugar&tags=||||8752.144|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:G|isu:1|wc:5|qr_nm:gd|cs:14781|com-cf:nl|ptrs:na|mc:105916|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261212|mrd:261212|prdt:261212&src_ref=c3JjX3JlZj04MTQyNTU0OQ==&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=23041684788&pos=4&kwd=trust classic sugar&tags=||||8752.144|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:G|isu:1|wc:5|qr_nm:gd|cs:14784|com-cf:nl|ptrs:na|mc:105916|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261213|mrd:261213|prdt:261213&src_ref=c3JjX3JlZj04MTQyNTU0OQ==&view=grid",
           "matched_title": "Refined Trust Demerara Brown Sugar, Granules, Packaging Size: 1 Kg (per Kilogram)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:50Z",
+          "fetched_at": "2026-12-13T14:56:01Z",
           "status": "ok"
         }
       }
@@ -383,40 +383,40 @@
       "name": "Aashirvaad Shudh Chakki Atta",
       "brand": "Aashirvaad",
       "pack": "5 kg",
-      "average_price": 252.0,
+      "average_price": 294.0,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/product/aashirvaad-shudh-whole-wheat-chakki-atta-5-kg-mr0mwm-132487249",
-          "matched_title": "Buy Aashirvaad Shudh Whole Wheat Chakki Atta 5 kg Online at Best Prices in India - JioMart",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:45Z",
+          "fetched_at": "2026-12-13T14:55:56Z",
           "status": "not_found",
-          "note": "JioMart shows 'Currently unavailable' without local Indian pincode"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 237.0,
+          "price": 278.0,
           "source_url": "https://www.bigbasket.com/pd/40127506/aashirvaad-shudh-chakki-atta-5-kg/",
-          "matched_title": "Buy Aashirvaad Shudh Chakki Atta Online at Best Price of Rs 237",
-          "method": "direct",
-          "fetched_at": "2026-12-12T15:59:49Z",
+          "matched_title": "Aashirvaad Shudh Chakki Atta, 5 kg",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:07Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 244.0,
-          "source_url": "https://www.google.com/goto",
-          "matched_title": "Buy Aashirvaad Select 100% MP Sharbati Atta Online",
+          "price": 329.0,
+          "source_url": "https://blinkit.com/prn/aashirvaad-m.p.-chakki-atta/prid/525463",
+          "matched_title": "Aashirvaad 0% Maida, 100 % MP Chakki Atta Price",
           "method": "search_index",
-          "fetched_at": "2026-12-12T15:59:57Z",
+          "fetched_at": "2026-12-13T14:56:10Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 275.0,
-          "source_url": "https://export.indiamart.com/products/?id=25529911173&pos=9&kwd=aashirvaad shudh chakki atta&tags=BA||||8584.299|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15827|com-cf:nl|ptrs:na|mc:189378|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-7-2-1|qrd:261212|mrd:260915|prdt:261212&src_ref=c3JjX3JlZj0xNjAwNDAw&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=25529911173&pos=9&kwd=aashirvaad shudh chakki atta&tags=BA||||8584.299|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15829|com-cf:nl|ptrs:na|mc:189378|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-7-2-1|qrd:261213|mrd:260915|prdt:261213&src_ref=c3JjX3JlZj0xNjAwNDAw&view=grid",
           "matched_title": "Aashirvaad Wheat Atta, 1 KG 2 KG 5 KG 10 KG (₹55/kg × 5 kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:53Z",
+          "fetched_at": "2026-12-13T14:56:04Z",
           "status": "ok"
         }
       }
@@ -427,40 +427,40 @@
       "name": "Fortune Chakki Fresh Atta",
       "brand": "Fortune",
       "pack": "5 kg",
-      "average_price": 236.0,
+      "average_price": 241.0,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/product/fortune-chakki-fresh-atta-5-kg-mffmtn-7507147",
-          "matched_title": "Buy Fortune Chakki Fresh Atta 5 kg Online at Best Prices in India - JioMart",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T15:59:55Z",
+          "fetched_at": "2026-12-13T14:56:02Z",
           "status": "not_found",
-          "note": "JioMart shows 'Currently unavailable' without local Indian pincode"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
           "price": 240.0,
           "source_url": "https://www.bigbasket.com/pd/40120174/fortune-chakki-fresh-atta-100-atta-0-maida-5-kg/",
-          "matched_title": "Buy Fortune Chakki Fresh Atta Online at Best Price of Rs 240",
-          "method": "direct",
-          "fetched_at": "2026-12-12T16:00:02Z",
+          "matched_title": "Fortune Chakki Fresh Atta/Godihittu 5 kg",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:11Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 229.0,
-          "source_url": "https://blinkit.com/prn/fortune-fresh-100-atta-0-maida-chakki-atta/prid/380156",
-          "matched_title": "Buy Fortune Fresh (100% Atta, 0% Maida) Chakki Atta Online",
+          "price": 244.0,
+          "source_url": "https://blinkit.com/prn/whole-farm-chakki-atta-100-atta-0-maida/prid/514893",
+          "matched_title": "Buy Whole Farm Chakki Atta (100% Atta, 0% Maida) (5 kg) ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:12Z",
+          "fetched_at": "2026-12-13T14:56:14Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 239.0,
-          "source_url": "https://export.indiamart.com/products/?id=2859577720012&pos=6&kwd=fortune fortune mill fresh flour&tags=BA||||8230.883|Price|product||-|-qr_nm:gd|cs:14263|res:RC2|com-cf:nl|ptrs:na|ktp:N0|mc:3398|cat:171|mtp:G|qry_typ:P|lang:hi|wc:5|rtn:1-0-0-0-3-6-0|qrd:261212|mrd:261212|prdt:261212|qtr:1&src_ref=c3JjX3JlZj0yMTIyOTA0MDU=&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=2859577720012&pos=4&kwd=fortune chakki fresh atta&tags=BA||||8230.883|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:G|isu:1|wc:6|qr_nm:gd|cs:15221|com-cf:nl|ptrs:na|mc:3398|cat:171|qry_typ:P|lang:en|rtn:0-0-0-0-3-7-0|qrd:261213|mrd:261213|prdt:261213&src_ref=c3JjX3JlZj0yMTIyOTA0MDU=&view=grid",
           "matched_title": "Fortune Chakki Fresh Atta, Packaging Size: 5 Kg (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:08Z",
+          "fetched_at": "2026-12-13T14:56:07Z",
           "status": "ok"
         }
       }
@@ -471,40 +471,40 @@
       "name": "Pillsbury Chakki Fresh Atta",
       "brand": "Pillsbury",
       "pack": "5 kg",
-      "average_price": 247.5,
+      "average_price": 305.0,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/pillsbury-chakki-fresh-atta-flour-5-kg/490000040",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:02Z",
+          "fetched_at": "2026-12-13T14:56:04Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 249.5,
+          "price": 226.0,
           "source_url": "https://www.bigbasket.com/pd/124656/pillsbury-atta-chakki-fresh-5-kg-pouch/",
-          "matched_title": "Buy Pillsbury Atta Chakki Fresh 5 Kg Pouch Online At Best Price of Rs 249.5",
-          "method": "direct",
-          "fetched_at": "2026-12-12T16:00:11Z",
+          "matched_title": "Pillsbury Chakki Atta, 5 kg Pouch",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:15Z",
           "status": "ok"
         },
         "blinkit": {
-          "price": 218.0,
+          "price": 414.0,
           "source_url": "https://blinkit.com/prn/pillsbury-fresh-superior-quality-chakki-atta-100-atta-0-maida/prid/55399",
           "matched_title": "Pillsbury Fresh Superior-Quality Chakki Atta (0% Maida) ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:19Z",
+          "fetched_at": "2026-12-13T14:56:17Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 275.0,
-          "source_url": "https://export.indiamart.com/products/?id=19410493933&pos=1&kwd=pillsbury chakki fresh flour&tags=||||8211.142|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:16190|com-cf:nl|ptrs:na|mc:200112|cat:171|qry_typ:P|lang:hi|rtn:0-0-0-0-2-8-0|qrd:261212|mrd:260915|prdt:261212|qtr:1&src_ref=c3JjX3JlZj0xNDg2MTE3Mw==&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=19410493933&pos=1&kwd=pillsbury chakki fresh flour&tags=||||8211.142|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:16192|com-cf:nl|ptrs:na|mc:200112|cat:171|qry_typ:P|lang:hi|rtn:0-0-0-0-2-8-0|qrd:261213|mrd:260915|prdt:261213|qtr:1&src_ref=c3JjX3JlZj0xNDg2MTE3Mw==&view=grid",
           "matched_title": "Pillsbury Atta Nature Fresh, 1 Kg (₹55/kg × 5 kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:15Z",
+          "fetched_at": "2026-12-13T14:56:10Z",
           "status": "ok"
         }
       }
@@ -515,40 +515,40 @@
       "name": "Fortune Sunlite Refined Sunflower Oil",
       "brand": "Fortune",
       "pack": "1 L",
-      "average_price": 188.57,
+      "average_price": 185.0,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/fortune-sunlite-refined-sunflower-oil-1-l-pouch/490000052",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:02Z",
+          "fetched_at": "2026-12-13T14:56:11Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 195.71,
+          "price": 185.0,
           "source_url": "https://www.bigbasket.com/pd/274145/fortune-sun-lite-sunflower-refined-oil-1-l-pouch/",
-          "matched_title": "Buy Fortune Sunflower Refined Oil Sun Lite 910 Gm Pouch Online At Best Price of Rs 195.71",
-          "method": "direct",
-          "fetched_at": "2026-12-12T16:00:06Z",
+          "matched_title": "Fortune Sunlite Refined Sunflower Oil, 1 L Pouch",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:20Z",
           "status": "ok"
         },
         "blinkit": {
           "price": 190.0,
-          "source_url": "https://blinkit.com/prn/fortune-sunlite-refined-sunflower-oil/prid/400963",
-          "matched_title": "Fortune Sunlite Refined Sunflower Oil Price",
+          "source_url": "https://blinkit.com/prn/fortune-sunlite-refined-sunflower-oil/prid/43",
+          "matched_title": "Buy Fortune Sunlite Refined Sunflower Oil (800 g) Online ...",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:16Z",
+          "fetched_at": "2026-12-13T14:56:24Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 180.0,
-          "source_url": "https://export.indiamart.com/products/?id=26735483262&pos=8&kwd=fortune sunlite refined sunflower oil&tags=BB||||8223.226|Price|product||-|-res:RC2|ktp:N0|stype:attr=1|mtp:S|isu:1|wc:7|qr_nm:gd|cs:16512|com-cf:nl|ptrs:na|mc:8082|cat:11|qry_typ:P|lang:en|rtn:1-0-0-0-4-5-0|qrd:261212|mrd:261116|prdt:261212|qcr:1&src_ref=c3JjX3JlZj0xNTk4MjQ5MDg=&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=26735483262&pos=8&kwd=fortune sunlite refined sunflower oil&tags=BB||||8223.226|Price|product||-|-res:RC2|ktp:N0|stype:attr=1|mtp:S|isu:1|wc:7|qr_nm:gd|cs:16514|com-cf:nl|ptrs:na|mc:8082|cat:11|qry_typ:P|lang:en|rtn:1-0-0-0-4-5-0|qrd:261213|mrd:261116|prdt:261213|qcr:1&src_ref=c3JjX3JlZj0xNTk4MjQ5MDg=&view=grid",
           "matched_title": "Fortune Refined Sunflower Oil, Packaging Type: Plastic Bottle (per Litre)",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:11Z",
+          "fetched_at": "2026-12-13T14:56:16Z",
           "status": "ok"
         }
       }
@@ -559,24 +559,24 @@
       "name": "Saffola Gold Blended Cooking Oil",
       "brand": "Saffola",
       "pack": "1 L",
-      "average_price": 237.2,
+      "average_price": 199.33,
       "sites_ok": 3,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/saffola-gold-ricebran-based-blended-oil-1-l-pouch/490000057",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:08Z",
+          "fetched_at": "2026-12-13T14:56:12Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 213.6,
-          "source_url": "https://www.bigbasket.com/pd/147491/saffola-gold-refined-cooking-oil-blended-rice-bran-sunflower-oil-helps-keeps-heart-healthy-1-l-pouch/",
-          "matched_title": "Buy Saffola Gold Edible Oil 1 Ltr Pouch Online At Best Price of Rs 213.6",
-          "method": "direct",
-          "fetched_at": "2026-12-12T16:00:18Z",
+          "price": 100.0,
+          "source_url": "https://www.google.com/goto",
+          "matched_title": "Saffola Gold Multi-Source Edible Oil",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:23Z",
           "status": "ok"
         },
         "blinkit": {
@@ -584,15 +584,15 @@
           "source_url": "https://blinkit.com/prn/saffola-gold-corn-rice-bran-refined-blended-cooking-oil-1-ltr/prid/488303",
           "matched_title": "Buy Saffola Gold Corn & Rice Bran Cooking Oil (1 ltr) Online",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:26Z",
+          "fetched_at": "2026-12-13T14:56:25Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 299.0,
-          "source_url": "https://export.indiamart.com/products/?id=19424096433&pos=1&kwd=saffola gold oil&tags=BB||||8211.142|Price|product||-|-res:RC2|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:5|qr_nm:gd|cs:14653|com-cf:nl|ptrs:na|mc:194620|cat:11|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261212|mrd:260929|prdt:261212|qcr:1&src_ref=c3JjX3JlZj0xNDg2MTE3Mw==&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=19424096433&pos=1&kwd=saffola gold oil&tags=BB||||8211.142|Price|product||-|-res:RC2|ktp:N0|stype:attr=1|mtp:Brn|isu:1|wc:5|qr_nm:gd|cs:14655|com-cf:nl|ptrs:na|mc:194620|cat:11|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261213|mrd:260929|prdt:261213|qcr:1&src_ref=c3JjX3JlZj0xNDg2MTE3Mw==&view=grid",
           "matched_title": "Saffola Gold Oil (per Litre)",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:21Z",
+          "fetched_at": "2026-12-13T14:56:19Z",
           "status": "ok"
         }
       }
@@ -603,40 +603,41 @@
       "name": "Dhara Refined Sunflower Oil",
       "brand": "Dhara",
       "pack": "1 L",
-      "average_price": 188.39,
-      "sites_ok": 3,
+      "average_price": 147.5,
+      "sites_ok": 2,
       "sites": {
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/dhara-refined-sunflower-oil-1-l-pouch/490012729",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:21Z",
+          "fetched_at": "2026-12-13T14:56:17Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
-          "price": 185.17,
+          "price": null,
           "source_url": "https://www.bigbasket.com/pd/276757/dhara-refined-sunflower-oil-1-l-pouch/",
-          "matched_title": "Buy Dhara Refined Sunflower Oil 1 Ltr Pouch Online At Best Price of Rs 185.17",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:25Z",
-          "status": "ok"
+          "fetched_at": "2026-12-13T14:56:19Z",
+          "status": "not_found",
+          "note": "BigBasket blocked datacenter IP (Akamai 403)"
         },
         "blinkit": {
           "price": 205.0,
-          "source_url": "https://blinkit.com/prn/dhara-health-refined-sunflower-oil/prid/44",
+          "source_url": "https://blinkit.com/prn/dhara-refined-sunflower-oil/prid/52183",
           "matched_title": "Dhara Health Refined Sunflower Oil Price",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:34Z",
+          "fetched_at": "2026-12-13T14:56:37Z",
           "status": "ok"
         },
         "indiamart": {
-          "price": 175.0,
-          "source_url": "https://dir.indiamart.com/impcat/dhara-sunflower-oil.html",
-          "matched_title": "Dhara Sunflower Oil - Latest Price, Dealers & Retailers in ...",
+          "price": 90.0,
+          "source_url": "https://www.indiamart.com/proddetail/1-ltr-dhara-refined-sunflower-oil-pouch-20670223630.html",
+          "matched_title": "1 Ltr Dhara Refined Sunflower Oil Pouch at ₹ 90/litre",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:36Z",
+          "fetched_at": "2026-12-13T14:56:39Z",
           "status": "ok"
         }
       }
@@ -653,18 +654,18 @@
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/surf-excel-quick-wash-detergent-powder-1-kg/490003777",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:28Z",
+          "fetched_at": "2026-12-13T14:56:19Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
           "price": 198.0,
           "source_url": "https://www.bigbasket.com/pd/266953/surf-excel-quick-wash-detergent-powder-1-kg/",
-          "matched_title": "Buy Surf Excel Quick Wash Detergent Powder 1 Kg Online At Best Price of Rs 198",
-          "method": "direct",
-          "fetched_at": "2026-12-12T16:00:40Z",
+          "matched_title": "Surf Excel Quick Wash Detergent Powder, 1 kg",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:39Z",
           "status": "ok"
         },
         "blinkit": {
@@ -672,15 +673,15 @@
           "source_url": "https://blinkit.com/prn/surf-excel-quick-wash-detergent-powder/prid/11619",
           "matched_title": "Buy Surf Excel Quick Wash Detergent Powder Online",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:50Z",
+          "fetched_at": "2026-12-13T14:56:43Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 220.0,
-          "source_url": "https://export.indiamart.com/products/?id=2851591448073&pos=1&kwd=surf excel quick wash&tags=BB||||8307.81|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15116|com-cf:nl|ptrs:na|mc:185002|cat:225|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261212|mrd:261212|prdt:261212&src_ref=c3JjX3JlZj0yNTUwMTczOA==&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=2851591448073&pos=1&kwd=surf excel quick wash&tags=BB||||8307.81|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15119|com-cf:nl|ptrs:na|mc:185002|cat:225|qry_typ:P|lang:en|rtn:0-0-0-0-4-6-0|qrd:261213|mrd:261213|prdt:261213&src_ref=c3JjX3JlZj0yNTUwMTczOA==&view=grid",
           "matched_title": "Surf Excel Quick Wash Detergent Washing Powder 1 Kg (per Piece)",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:45Z",
+          "fetched_at": "2026-12-13T14:56:34Z",
           "status": "ok"
         }
       }
@@ -697,34 +698,34 @@
         "jiomart": {
           "price": null,
           "source_url": "https://www.jiomart.com/p/groceries/tide-plus-lemon-and-mint-detergent-powder-1-kg/490003905",
-          "matched_title": "JioMart: India's online shopping",
+          "matched_title": "",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:30Z",
+          "fetched_at": "2026-12-13T14:56:26Z",
           "status": "not_found",
-          "note": "JioMart requires local Indian pincode in browser to display price"
+          "note": "JioMart blocked or did not expose price"
         },
         "bigbasket": {
           "price": 133.0,
           "source_url": "https://www.bigbasket.com/pd/264009/tide-plus-detergent-washing-powder-extra-power-jasmine-rose-1-kg/",
-          "matched_title": "Buy Tide Plus Detergent Washing Powder Extra Power Jasmine Rose 1 Kg Online At Best Price of Rs 133",
-          "method": "direct",
-          "fetched_at": "2026-12-12T16:00:36Z",
+          "matched_title": "Tide Deep Clean Jasmine & Rose Fragrance Detergent ...",
+          "method": "search_index",
+          "fetched_at": "2026-12-13T14:56:40Z",
           "status": "ok"
         },
         "blinkit": {
           "price": 93.0,
-          "source_url": "https://blinkit.com/prn/tide-double-power-jasmine-rose-detergent-powder/prid/154617",
+          "source_url": "https://blinkit.com/prn/tide-plus-double-power-detergent-powder/prid/154617",
           "matched_title": "Buy Tide Plus Double Power Detergent Powder Online",
           "method": "search_index",
-          "fetched_at": "2026-12-12T16:00:43Z",
+          "fetched_at": "2026-12-13T14:56:43Z",
           "status": "ok"
         },
         "indiamart": {
           "price": 130.0,
-          "source_url": "https://export.indiamart.com/products/?id=2854702898348&pos=1&kwd=tide plus detergent powder&tags=BB||||8307.81|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15662|com-cf:nl|ptrs:na|mc:185014|cat:225|qry_typ:P|lang:en|rtn:0-0-0-1-4-4-1|qrd:261212|mrd:261212|prdt:261212&src_ref=c3JjX3JlZj0yNTUwMTczOA==&view=grid",
+          "source_url": "https://export.indiamart.com/products/?id=2854702898348&pos=1&kwd=tide plus detergent powder&tags=BB||||8307.81|Price|product||-|-res:RC3|ktp:N0|stype:attr=1-br|mtp:Brn|isu:1|wc:6|qr_nm:gd|cs:15665|com-cf:nl|ptrs:na|mc:185014|cat:225|qry_typ:P|lang:en|rtn:0-0-0-1-4-4-1|qrd:261213|mrd:261213|prdt:261213&src_ref=c3JjX3JlZj0yNTUwMTczOA==&view=grid",
           "matched_title": "Tide Plus Detergent Washing Powder With Double Power Lemon And Mint Pack 1 Kg (per Kg)",
           "method": "direct",
-          "fetched_at": "2026-12-12T16:00:39Z",
+          "fetched_at": "2026-12-13T14:56:37Z",
           "status": "ok"
         }
       }
